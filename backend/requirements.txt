@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+requests
+langchain
+langchain-core
+langchain-google-genai
+pandas
+python-dotenv
+
+
+
